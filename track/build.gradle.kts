@@ -16,8 +16,8 @@ group = "io.github.leavesczy"
 version = "2.0.0"
 
 gradlePlugin {
-    website.set("https://github.com/leavesCZY/Track")
-    vcsUrl.set("https://github.com/leavesCZY/Track")
+    website.set("https://github.com/leavesczy/Track")
+    vcsUrl.set("https://github.com/leavesczy/Track")
     plugins {
         create("TrackPlugin") {
             id = "${group}.track"

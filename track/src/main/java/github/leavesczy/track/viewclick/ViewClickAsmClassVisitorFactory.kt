@@ -80,6 +80,7 @@ private class ViewClickClassVisitor(
                 methodNode.isSkipOnClick() -> {
                     // 带 skip 注解的 onClick 本身不插桩；方法体内的 lambda 仍会扫描。
                 }
+
                 methodNode.isViewOnClickMethod() -> {
                     shouldHookMethodList.add(element = methodNode)
                 }

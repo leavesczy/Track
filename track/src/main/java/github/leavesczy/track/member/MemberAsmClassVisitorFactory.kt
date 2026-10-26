@@ -123,6 +123,7 @@ private class MemberMethodVisitor(
                     "$className 发现符合规则的指令：GETSTATIC $owner $name $descriptor , 替换为 GETSTATIC $proxyOwner $name $descriptor ，完成处理..."
                 }
             }
+
             Opcodes.GETFIELD -> {
                 val methodDescriptor = Type.getMethodDescriptor(
                     Type.getType(descriptor),
@@ -139,6 +140,7 @@ private class MemberMethodVisitor(
                     "$className 发现符合规则的指令：GETFIELD $owner $name $descriptor , 替换为 INVOKESTATIC $proxyOwner $name $methodDescriptor ，完成处理..."
                 }
             }
+
             else -> {
                 super.visitFieldInsn(opcode, owner, name, descriptor)
             }
@@ -193,7 +195,10 @@ private class MemberMethodVisitor(
     ): MemberConfig.MemberReplacement? {
         val candidates = index[memberKey(owner = owner, name = name)] ?: return null
         return candidates.find { replacement ->
-            matchesDescriptor(ruleDescriptor = replacement.descriptor, actualDescriptor = descriptor)
+            matchesDescriptor(
+                ruleDescriptor = replacement.descriptor,
+                actualDescriptor = descriptor
+            )
         }
     }
 

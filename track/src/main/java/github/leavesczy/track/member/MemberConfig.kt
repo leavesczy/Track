@@ -19,7 +19,8 @@ internal data class MemberConfig(
     val replacements: Set<MemberReplacement>
 ) : BaseTrackConfig {
 
-    val proxyClasses: Set<String> = replacements.mapTo(destination = mutableSetOf()) { it.proxyClass }
+    val proxyClasses: Set<String> =
+        replacements.mapTo(destination = mutableSetOf()) { it.proxyClass }
 
     /**
      * @param ownerClass ASM 内部名（斜杠分隔）

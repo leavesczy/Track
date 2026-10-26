@@ -20,4 +20,4 @@ Track 是一个适用于 Android 的字节码插桩库
 - [Android ASM 字节码插桩：Jetpack Compose 实现双击防抖](https://juejin.cn/post/7158061389503250445)
 - [Android ASM 字节码插桩：替换字节码指令](https://juejin.cn/post/7422658245933875252)
 
-接入指南：[Wiki](https://github.com/leavesCZY/Track/wiki)
+接入指南：[Wiki](https://github.com/leavesczy/Track/wiki)

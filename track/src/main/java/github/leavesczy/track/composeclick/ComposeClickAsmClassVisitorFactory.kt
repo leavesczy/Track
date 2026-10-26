@@ -140,7 +140,10 @@ private class ComposeClickClassVisitor(
     private fun MethodNode.findSlotByPutField(
         fieldName: String,
         fieldDesc: String,
-        putFields: List<FieldInsnNode> = findPutFieldInsns(fieldName = fieldName, fieldDesc = fieldDesc)
+        putFields: List<FieldInsnNode> = findPutFieldInsns(
+            fieldName = fieldName,
+            fieldDesc = fieldDesc
+        )
     ): Int {
         if (putFields.isEmpty()) {
             throw composeClickTrackError(
