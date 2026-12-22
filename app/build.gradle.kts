@@ -16,12 +16,14 @@ plugins {
 android {
     namespace = "github.leavesczy.track"
     compileSdk {
-        version = release(version = 37)
+        version = release(version = 37) {
+            minorApiLevel = 2
+        }
     }
     defaultConfig {
         applicationId = "github.leavesczy.track"
         minSdk {
-            version = release(version = 23)
+            version = release(version = 24)
         }
         targetSdk {
             version = release(version = 37)
